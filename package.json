@@ -1,0 +1,17 @@
+{
+  "name": "panda-styled-typecheck-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "codegen": "panda codegen",
+    "check:fast": "tsc -p tsconfig.fast.json --extendedDiagnostics",
+    "check:slow": "tsc -p tsconfig.slow.json --extendedDiagnostics"
+  },
+  "devDependencies": {
+    "@pandacss/dev": "2.7.0",
+    "@pandacss/preset-base": "2.7.0",
+    "@types/react": "19.3.4",
+    "react": "19.3.1",
+    "typescript": "5.9.3"
+  }
+}
